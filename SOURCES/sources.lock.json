@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "fakeroot_1.37.1.2.orig.tar.gz",
+      "gost12": "54e6862fcfd1a8c9f2efa9d161c495532e3e4abca40cf1c1600106b2c8e45bc3",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "fakeroot_1.37.1.2.orig.tar.gz",
+      "remote_url": "https://ftp.debian.org/debian/pool/main/f/fakeroot/fakeroot_1.37.1.2.orig.tar.gz",
+      "sha256": "959496928c8a676ec8377f665ff6a19a707bfad693325f9cc4a4126642f53224",
+      "size": 594008,
+      "token": "https://ftp.debian.org/debian/pool/main/f/fakeroot/fakeroot_1.37.1.2.orig.tar.gz",
+      "wanted": "fakeroot_1.37.1.2.orig.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "fakeroot",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.37.1.2-1",
+    "name": "fakeroot",
+    "release": "1",
+    "version": "1.37.1.2"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "fakeroot.spec",
+    "gost12": "9928daef0a8d37e2a1fd195aa8a27ede0587e0a56584dfe0ecb20d146c77bc3c",
+    "preprocessed_sha256": "6291611106eda0f89e55fd1631e5ef6377686812a23ec37423a4f99cf1ecc15d",
+    "sha256": "5a4415f653337579474853c6df69542e1fd247aee9ea20594f414c135b64a3be"
+  }
+}

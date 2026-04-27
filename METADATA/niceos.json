@@ -1,0 +1,105 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:fakeroot:fakeroot:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "libacl-devel",
+      "libcap-devel"
+    ],
+    "Obsoletes": [
+      "fakeroot-ng"
+    ],
+    "Provides": [
+      "fakeroot-ng = 1.37.1.2-1"
+    ],
+    "Requires": [
+      "fakeroot-libs = 1.37.1.2-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/fakeroot@1.37.1.2-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "830073b66219d4604a631a718d9f896af31ee73a121d82ae1cb7a131bc1d76da",
+  "metadata_format": 2,
+  "package_dir": "fakeroot",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/fakeroot.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "fakeroot_1.37.1.2.orig.tar.gz",
+        "gost12": "54e6862fcfd1a8c9f2efa9d161c495532e3e4abca40cf1c1600106b2c8e45bc3",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "fakeroot_1.37.1.2.orig.tar.gz",
+        "remote_url": "https://ftp.debian.org/debian/pool/main/f/fakeroot/fakeroot_1.37.1.2.orig.tar.gz",
+        "sha256": "959496928c8a676ec8377f665ff6a19a707bfad693325f9cc4a4126642f53224",
+        "size": 594008,
+        "token": "https://ftp.debian.org/debian/pool/main/f/fakeroot/fakeroot_1.37.1.2.orig.tar.gz",
+        "wanted": "fakeroot_1.37.1.2.orig.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.37.1.2-1",
+    "gost12": "9928daef0a8d37e2a1fd195aa8a27ede0587e0a56584dfe0ecb20d146c77bc3c",
+    "license": "GPL-3.0-or-later",
+    "name_tag": "fakeroot",
+    "preprocessed_sha256": "6291611106eda0f89e55fd1631e5ef6377686812a23ec37423a4f99cf1ecc15d",
+    "release": "1",
+    "sha256": "5a4415f653337579474853c6df69542e1fd247aee9ea20594f414c135b64a3be",
+    "summary": "Gives a fake root environment",
+    "url": "https://tracker.debian.org/pkg/fakeroot",
+    "version": "1.37.1.2"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "ftp.debian.org",
+      "tracker.debian.org"
+    ]
+  }
+}

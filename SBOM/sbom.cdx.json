@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://tracker.debian.org/pkg/fakeroot"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-3.0-or-later"
+          }
+        }
+      ],
+      "name": "fakeroot",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "fakeroot"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.37.1.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "5a4415f653337579474853c6df69542e1fd247aee9ea20594f414c135b64a3be"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "830073b66219d4604a631a718d9f896af31ee73a121d82ae1cb7a131bc1d76da"
+        }
+      ],
+      "purl": "pkg:rpm/fakeroot@1.37.1.2-1",
+      "type": "library",
+      "version": "1.37.1.2-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "959496928c8a676ec8377f665ff6a19a707bfad693325f9cc4a4126642f53224"
+        }
+      ],
+      "name": "fakeroot_1.37.1.2.orig.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://ftp.debian.org/debian/pool/main/f/fakeroot/fakeroot_1.37.1.2.orig.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "fakeroot_1.37.1.2.orig.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://tracker.debian.org/pkg/fakeroot"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-3.0-or-later"
+          }
+        }
+      ],
+      "name": "fakeroot",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "fakeroot"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.37.1.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "5a4415f653337579474853c6df69542e1fd247aee9ea20594f414c135b64a3be"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "830073b66219d4604a631a718d9f896af31ee73a121d82ae1cb7a131bc1d76da"
+        }
+      ],
+      "purl": "pkg:rpm/fakeroot@1.37.1.2-1",
+      "type": "library",
+      "version": "1.37.1.2-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

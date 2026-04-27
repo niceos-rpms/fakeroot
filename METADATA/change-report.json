@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "fakeroot",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "1.37.1.2-1",
+        "old": "1.37.1.2-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "fakeroot",
+        "old": "fakeroot"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "1.37.1.2",
+        "old": "1.37.1.2"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "fakeroot_1.37.1.2.orig.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "5a4415f653337579474853c6df69542e1fd247aee9ea20594f414c135b64a3be",
+      "exists_in_core": true,
+      "new_sha256": "5a4415f653337579474853c6df69542e1fd247aee9ea20594f414c135b64a3be",
+      "old_lock_sha256": "5a4415f653337579474853c6df69542e1fd247aee9ea20594f414c135b64a3be"
+    },
+    "spec_file": "fakeroot.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "fakeroot",
+  "run_id": "20260427T175349Z"
+}
